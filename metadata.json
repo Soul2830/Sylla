@@ -1,0 +1,6 @@
+{
+  "name": "AI Video Editor",
+  "description": "A Human x AI Video Editor where the AI acts as a professional editor to propose cuts, transitions, and pacing based on user intent.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
